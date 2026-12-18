@@ -297,21 +297,21 @@
               "duration": "1 месяц",
               "price": 3600,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "in",
               "regionName": "Великобритания"
             },
             {
               "duration": "3 месяца",
               "price": 7500,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "in",
               "regionName": "Великобритания"
             },
             {
               "duration": "12 месяцев",
               "price": 17000,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "in",
               "regionName": "Великобритания"
             }
           ]
@@ -336,21 +336,21 @@
               "duration": "1 месяц",
               "price": 2800,
               "plan": "PS Plus Essential",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "3 месяца",
               "price": 4000,
               "plan": "PS Plus Essential",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "12 месяцев",
               "price": 9300,
               "plan": "PS Plus Essential",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             }
           ]
@@ -369,21 +369,21 @@
               "duration": "1 месяц",
               "price": 3000,
               "plan": "PS Plus Extra",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "3 месяца",
               "price": 5500,
               "plan": "PS Plus Extra",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "12 месяцев",
               "price": 14300,
               "plan": "PS Plus Extra",
-              "region": "tr",
+              "region": "us",
               "regionName": "США"
             }
           ]
@@ -403,21 +403,21 @@
               "duration": "1 месяц",
               "price": 3200,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "3 месяца",
               "price": 6500,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "12 месяцев",
               "price": 15500,
               "plan": "PS Plus Premium",
-              "region": "sub",
+              "region": "us",
               "regionName": "США"
             }
           ]
@@ -436,21 +436,21 @@
               "duration": "1 месяц",
               "price": 1900,
               "plan": "EA Play",
-              "region": "ua",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "3 месяца",
               "price": 3000,
               "plan": "EA Play",
-              "region": "ua",
+              "region": "us",
               "regionName": "США"
             },
             {
               "duration": "12 месяцев",
               "price": 5000,
               "plan": "EA Play",
-              "region": "ua",
+              "region": "us",
               "regionName": "США"
             }
           ]
