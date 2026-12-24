@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#061426">
   <meta name="description" content="Playbox Store — игры, подписки, предзаказы и DLC для PlayStation.">
   <title>Playbox Store — PlayStation</title>
-  <link rel="stylesheet" href="assets/r544946601e7b/styles.css">
+  <link rel="stylesheet" href="assets/r1b0dd08b90c3/styles.css">
 </head>
 <body>
   <div id="bootLoading" class="boot-loading"><div class="loading-state"><span class="spinner"></span>Загружаю Playbox…</div></div>
@@ -113,9 +113,14 @@
   <div id="cartOverlay" class="overlay" aria-hidden="true"><section class="overlay-panel cart" role="dialog" aria-modal="true" aria-label="Корзина"><header class="overlay-head"><h2>🛒 Корзина</h2><button class="close-btn" type="button" data-cart-close>×</button></header><div class="overlay-body" data-cart-body></div><div class="cart-actions"><button type="button" class="cart-copy-btn" data-cart-copy><span aria-hidden="true">📋</span> Скопировать заказ</button><button type="button" class="cart-whatsapp-btn" data-cart-action="whatsapp"><span aria-hidden="true">●</span> WhatsApp</button><button type="button" class="cart-telegram-btn" data-cart-action="telegram"><span aria-hidden="true">➤</span> Telegram</button><button type="button" class="cart-vk-btn" data-cart-action="vk"><span aria-hidden="true">VK</span> ВКонтакте</button><button type="button" class="cart-max-btn" data-cart-action="max"><span aria-hidden="true">✦</span> MAX</button><button type="button" class="cart-clear-btn" data-cart-clear><span aria-hidden="true">🗑</span> Очистить корзину</button></div></section></div>
   <div id="favoritesOverlay" class="overlay" aria-hidden="true"><section class="overlay-panel cart" role="dialog" aria-modal="true" aria-label="Избранное"><header class="overlay-head"><h2>♡ Избранное</h2><button class="close-btn" type="button" data-fav-close>×</button></header><div class="overlay-body" data-fav-body></div></section></div>
   <div id="detailOverlay" class="overlay" aria-hidden="true"><section class="overlay-panel" role="dialog" aria-modal="true"><header class="overlay-head"><h2 data-detail-title>Описание</h2><button class="close-btn" type="button" data-detail-close>×</button></header><div class="overlay-body" data-detail-body></div></section></div>
+  <button type="button" id="cartFloat" class="cart-float" hidden aria-controls="cartOverlay" aria-haspopup="dialog" aria-label="Корзина">
+    <span class="cart-float-icon" aria-hidden="true">🛒</span>
+    <span class="cart-float-label">Корзина</span>
+    <span class="cart-float-count" id="cartFloatCount">0</span>
+  </button>
   <button id="backToTop" class="back-to-top" type="button" aria-label="Наверх" title="Наверх"><span aria-hidden="true">↑</span><b>Наверх</b></button>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <noscript><div class="fatal-error">Для работы каталога Playbox необходимо включить JavaScript.</div></noscript>
-  <script type="module" src="assets/r544946601e7b/main.js"></script>
+  <script type="module" src="assets/r1b0dd08b90c3/main.js"></script>
 </body>
 </html>
