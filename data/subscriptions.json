@@ -453,7 +453,11 @@
               "region": "us",
               "regionName": "США"
             }
-          ]
+          ],
+          "gameListLink": {
+            "text": "Список игр, которые входят в подписку EA Play",
+            "href": "https://psdeals.net/us-store/all-games/games?additional_stores=0&subscription=eaPlay"
+          }
         }
       ]
     }
